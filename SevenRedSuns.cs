@@ -11,7 +11,7 @@ namespace SevenRedSuns
 	public class SevenRedSunsPlugin : BaseUnityPlugin
 	{
 		public const string PLUGIN_GUID = "worshipthesun.sevenredsuns";
-		public const string PLUGIN_NAME = "Seven Red Suns";
+		public const string PLUGIN_NAME = "Spearmaster Expansion: Sunburn";
 		public const string PLUGIN_VERSION = "0.0.0";
 
 		private void Awake()
