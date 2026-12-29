@@ -1,0 +1,6 @@
+[ADD]MoonJelly_Cry1/vol=0.4 : MoonJelly_Cry1
+[ADD]MoonJelly_Cry2/vol=0.4 : MoonJelly_Cry2
+[ADD]MoonJelly_Cry3/vol=0.4 : MoonJelly_Cry3
+[ADD]MoonJelly_Cry4/vol=0.4 : MoonJelly_Cry4
+[ADD]MoonJelly_Cry5/vol=0.4 : MoonJelly_Cry5
+[ADD]MoonJelly_Cry6/vol=0.4 : MoonJelly_Cry6
