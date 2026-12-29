@@ -4,8 +4,12 @@
     "version": "0.-.0",
     "authors": "Freedom of Thought, Pengus, Peter Klaus, Ember (Dia), Catboy Five Pebbles, Kevpapita, olo gug",
     "description": "Mod that adds Seven Red Suns",
-    "requirements": [],
-    "requirements_names": [],
+    "requirements": [
+   "fisobs"
+ ],
+ "requirements_names": [
+   "Fisobs"
+ ],
     "tags": [],
     "checksum_override_version": false
 }
